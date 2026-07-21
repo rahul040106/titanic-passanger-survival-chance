@@ -1,0 +1,8 @@
+streamlit
+matplotlib
+tensorboard
+scikit-learn
+ipykernel
+pandas
+numpy
+tensorflow
